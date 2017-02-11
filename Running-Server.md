@@ -46,3 +46,5 @@ configuration is done in config.hjson - restart needed after change.
     * git clone https://github.com/mediathekview/mediathekviewweb.git
     * cd mediathekviewweb
     * npm install
+    * npm run build
+    * node app.js
