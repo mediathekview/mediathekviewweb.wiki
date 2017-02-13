@@ -13,7 +13,7 @@ Requirements:
 4. npm run build
 5. node app.js
 
-configuration is done in config.hjson - restart needed after change.
+configuration is done in config.hjson. A restart needed after change.
 
 
 ***
@@ -30,9 +30,9 @@ configuration is done in config.hjson - restart needed after change.
     * echo "deb https://artifacts.elastic.co/packages/5.x/apt stable main" | sudo tee -a /etc/apt/sources.list.d/elastic-5.x.list
     * sudo apt-get update && sudo apt-get install elasticsearch
 
-3. Config:
-    * > sudo nano /etc/elasticsearch/jvm.options
-    * > set -Xms 200m and -Xmx 1500m
+3. Configuration of Elasticsearch:
+    * sudo nano /etc/elasticsearch/jvm.options
+    * set -Xms 200m and -Xmx 1500m
 
 3. Node:  https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions
     * curl -sL https://deb.nodesource.com/setup_7.x | sudo -E bash -
@@ -48,3 +48,6 @@ configuration is done in config.hjson - restart needed after change.
     * npm install
     * npm run build
     * node app.js
+
+6. If you want to access your node server (running on port 8000) through port 80:
+    * sudo iptables -t nat -I PREROUTING -p tcp --dport 80 -j REDIRECT --to-port 8000
