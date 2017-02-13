@@ -7,18 +7,6 @@ Requirements:
 
 ***
 
-1. git clone https://github.com/bagbag/mediathekviewweb.git
-2. cd mediathekviewweb
-3. npm install
-4. npm run build
-5. node app.js
-
-configuration is done in config.hjson. A restart needed after change.
-
-
-***
-***
-
 ### Install Guide for clean Debian 9 Server
 
 1. Java
@@ -45,9 +33,12 @@ configuration is done in config.hjson. A restart needed after change.
     * sudo apt-get install git
     * git clone https://github.com/mediathekview/mediathekviewweb.git
     * cd mediathekviewweb
+    * configuration is done in config.hjson (the default web server port 8000; a restart is needed after change.)
     * npm install
     * npm run build
     * node app.js
 
 6. If you want to access your node server (running on port 8000) through port 80:
+
+    See https://stackoverflow.com/questions/18947356/node-js-app-cant-run-on-port-80-even-though-theres-no-other-process-blocking-t
     * sudo iptables -t nat -I PREROUTING -p tcp --dport 80 -j REDIRECT --to-port 8000
