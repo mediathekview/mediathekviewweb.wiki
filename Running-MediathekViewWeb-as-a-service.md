@@ -1,3 +1,10 @@
+### Simple way
+
+Install [pm2](https://github.com/Unitech/pm2).
+Follow their very [simple guide](https://github.com/Unitech/pm2#startup-script-generation).
+
+
+### DIY
 See https://github.com/ether/etherpad-lite/wiki/How-to-deploy-Etherpad-Lite-as-a-service ''mutatis mutandis'':
 please adapt its content according to your system configuration.
 
