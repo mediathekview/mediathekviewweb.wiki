@@ -2,8 +2,8 @@ Requirements:
 
 * node
 * npm
-* redis
-* elasticsearch
+* redis >=3.2
+* elasticsearch 5.x
 
 ***
 
